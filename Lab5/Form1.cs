@@ -9,13 +9,13 @@ namespace Lab5
 
         private void btnBai1_Click(object? sender, EventArgs e)
         {
-            using var formBai1 = new Bai1.Bai1();
+            using var formBai1 = new Bai1();
             OpenChildForm(formBai1);
         }
 
         private void btnBai2_Click(object? sender, EventArgs e)
         {
-            using var formBai2 = new Bai2.Bai2();
+            using var formBai2 = new Bai2();
             OpenChildForm(formBai2);
         }
 
