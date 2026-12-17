@@ -2,7 +2,7 @@ using MailKit;
 using MailKit.Net.Imap;
 using MimeKit;
 
-namespace lab5_bai1_2
+namespace Bai2
 {
     public partial class Bai2 : Form
     {

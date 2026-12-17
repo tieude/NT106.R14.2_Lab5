@@ -1,4 +1,4 @@
-namespace lab5_bai1_2
+namespace Bai1
 {
     partial class Bai1
     {

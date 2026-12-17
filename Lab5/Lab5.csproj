@@ -9,7 +9,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="MailKit" Version="5.0.0" />
+    <Compile Remove="Bai1\**;Bai2\**" />
+    <EmbeddedResource Remove="Bai1\**;Bai2\**" />
+    <None Remove="Bai1\**;Bai2\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="Bai1\Bai1.csproj" />
+    <ProjectReference Include="Bai2\Bai2.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,4 +1,4 @@
-namespace lab5_bai1_2
+namespace Lab5
 {
     public partial class Form1 : Form
     {
@@ -9,13 +9,13 @@ namespace lab5_bai1_2
 
         private void btnBai1_Click(object? sender, EventArgs e)
         {
-            using var formBai1 = new Bai1();
+            using var formBai1 = new Bai1.Bai1();
             OpenChildForm(formBai1);
         }
 
         private void btnBai2_Click(object? sender, EventArgs e)
         {
-            using var formBai2 = new Bai2();
+            using var formBai2 = new Bai2.Bai2();
             OpenChildForm(formBai2);
         }
 
