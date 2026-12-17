@@ -23,7 +23,6 @@ namespace Lab5
         {
             using var formBai3 = new Bai3();
             OpenChildForm(formBai3);
-            ShowPendingMessage("Bài 3: Đọc Mail (POP3)");
         }
 
         private void btnBai4_Click(object? sender, EventArgs e)
