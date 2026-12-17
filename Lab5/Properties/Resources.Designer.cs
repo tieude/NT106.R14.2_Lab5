@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace lab5_bai1_2.Properties {
+namespace Lab5.Properties {
     using System;
     
     

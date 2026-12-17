@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="lab5_bai1_2/lab5_bai1_2.csproj" />
+  <Project Path="Lab5/Bai1/Bai1.csproj" />
+  <Project Path="Lab5/Bai2/Bai2.csproj" />
+  <Project Path="Lab5/Lab5.csproj" />
 </Solution>

@@ -1,4 +1,4 @@
-﻿namespace lab5_bai1_2
+﻿namespace Lab5
 {
     partial class Form1
     {

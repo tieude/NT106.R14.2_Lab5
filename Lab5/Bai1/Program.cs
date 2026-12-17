@@ -1,4 +1,4 @@
-namespace lab5_bai1_2
+namespace Bai1
 {
     internal static class Program
     {
@@ -8,10 +8,9 @@ namespace lab5_bai1_2
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            Application.Run(new Bai1());
         }
     }
 }
+
