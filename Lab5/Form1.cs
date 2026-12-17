@@ -21,9 +21,8 @@ namespace Lab5
 
         private void btnBai3_Click(object? sender, EventArgs e)
         {
-            // TODO: Khi thành viên nhóm hoàn thành Bài 3, thay bằng:
-            // using var formBai3 = new Bai3();
-            // OpenChildForm(formBai3);
+            using var formBai3 = new Bai3();
+            OpenChildForm(formBai3);
             ShowPendingMessage("Bài 3: Đọc Mail (POP3)");
         }
 
