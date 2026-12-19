@@ -33,10 +33,8 @@ namespace Lab5
 
         private void btnBai5_Click(object? sender, EventArgs e)
         {
-            // TODO: Khi thành viên nhóm hoàn thành Bài 5, thay bằng:
-            // using var formBai5 = new Bai5();
-            // OpenChildForm(formBai5);
-            ShowPendingMessage("Bài 5: Hôm nay ăn gì?");
+            using var formBai5 = new HomNayAnGi.MainForm();
+            OpenChildForm(formBai5);
         }
 
         private void btnBai6_Click(object? sender, EventArgs e)

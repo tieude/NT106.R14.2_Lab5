@@ -7,7 +7,12 @@
 		<UseWindowsForms>true</UseWindowsForms>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<NoWarn>$(NoWarn);MSB3277</NoWarn>
+		<DefaultItemExcludes>$(DefaultItemExcludes);Bai5\**</DefaultItemExcludes>
 	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="Bai5\frontend\HomNayAnGi.csproj" />
+	</ItemGroup>
 
 	<ItemGroup>
 		<PackageReference Include="HtmlAgilityPack" Version="1.11.71" />
