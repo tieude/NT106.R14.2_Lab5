@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "TD1iL+LpcrU=",
+  "success": false,
+  "projectFilePath": "C:\\BaiTapemail\\NT106.R14.2_Lab5-bai-5\\NT106.R14.2_Lab5-bai-5\\Lab5\\Lab5.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to find project information for 'C:\\BaiTapemail\\NT106.R14.2_Lab5-bai-5\\NT106.R14.2_Lab5-bai-5\\Lab5\\Bai5\\frontend\\HomNayAnGi.csproj'. If you are using Visual Studio, this may be because the project is unloaded or not part of the current solution so run a restore from the command-line. Otherwise, the project file may be invalid or missing targets required for restore.",
+      "projectPath": "C:\\BaiTapemail\\NT106.R14.2_Lab5-bai-5\\NT106.R14.2_Lab5-bai-5\\Lab5\\Lab5.csproj",
+      "filePath": "C:\\BaiTapemail\\NT106.R14.2_Lab5-bai-5\\NT106.R14.2_Lab5-bai-5\\Lab5\\Lab5.csproj",
+      "libraryId": "C:\\BaiTapemail\\NT106.R14.2_Lab5-bai-5\\NT106.R14.2_Lab5-bai-5\\Lab5\\Bai5\\frontend\\HomNayAnGi.csproj",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}
