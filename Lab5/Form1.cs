@@ -27,10 +27,8 @@ namespace Lab5
 
         private void btnBai4_Click(object? sender, EventArgs e)
         {
-            // TODO: Khi thành viên nhóm hoàn thành Bài 4, thay bằng:
-            // using var formBai4 = new Bai4();
-            // OpenChildForm(formBai4);
-            ShowPendingMessage("Bài 4: Quản lý phòng vé");
+            using var formBai4 = new Bai4();
+            OpenChildForm(formBai4);
         }
 
         private void btnBai5_Click(object? sender, EventArgs e)
