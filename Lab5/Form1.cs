@@ -39,24 +39,13 @@ namespace Lab5
 
         private void btnBai6_Click(object? sender, EventArgs e)
         {
-            // TODO: Khi thành viên nhóm hoàn thành Bài 6, thay bằng:
-            // using var formBai6 = new Bai6();
-            // OpenChildForm(formBai6);
-            ShowPendingMessage("Bài 6: Email Client");
+            using var formBai6 = new Bai6();
+            OpenChildForm(formBai6);
         }
 
         private void btnExit_Click(object? sender, EventArgs e)
         {
             Close();
-        }
-
-        private static void ShowPendingMessage(string baiTitle)
-        {
-            MessageBox.Show(
-                $"{baiTitle} chưa được tích hợp vào form điều hướng.\nVui lòng gắn form tương ứng khi thành viên nhóm hoàn thành.",
-                "Chưa tích hợp",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Information);
         }
 
         private void OpenChildForm(Form childForm)
